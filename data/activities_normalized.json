@@ -10086,5 +10086,18 @@
     "start_date_local": "2026-11-27T18:50:17Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21170361015",
+    "moving_time": 3180.0,
+    "name": "1. Upper - Engine Room",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-29T20:20:16Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
