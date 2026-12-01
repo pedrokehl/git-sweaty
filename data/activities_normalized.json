@@ -10099,5 +10099,18 @@
     "start_date_local": "2026-11-29T20:20:16Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21179460453",
+    "moving_time": 3169.0,
+    "name": "3. Upper - The Sculptor",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-30T18:16:57Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
