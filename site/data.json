@@ -7073,6 +7073,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21466589063",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "name": "Afternoon workout \ud83d\udcaa",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21478111204",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13869,6 +13878,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4518.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21478111204"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3807.0
         }
       },
       "Yoga": {
@@ -13893,7 +13911,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:14:54.852494+00:00",
+  "generated_at": "2026-12-27T19:21:37.432364+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/7494916",
   "repo": "pedrokehl/git-sweaty",
