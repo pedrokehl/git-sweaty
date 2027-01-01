@@ -10255,5 +10255,18 @@
     "start_date_local": "2026-12-30T16:05:56Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 5058.8,
+    "elevation_gain": 0.0,
+    "id": "21544168721",
+    "moving_time": 1689.0,
+    "name": "New Year Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T09:00:59Z",
+    "type": "Run",
+    "year": 2027
   }
 ]
